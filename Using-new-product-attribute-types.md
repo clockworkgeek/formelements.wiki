@@ -30,3 +30,6 @@ If a widget-type attribute has the "Visible on Product View Page on Front-end" o
 
 ### Media File
 The media file type works much like the widget type when made visible, except it helps a bit more by displaying the file in an `<img>` tag.  If it did not only an URL would be displayed instead.
+
+### Uninstalling
+The new attributes you create will depend on Form Elements extension.  If this extension is uninstalled you must first delete those dependent attributes or some parts of your store will break.
